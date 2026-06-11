@@ -1,0 +1,29 @@
+body {
+    background-color: #e3eaf0; 
+    color: rgb(18, 19, 20);
+    font-family: Source Sans Pro;
+}
+h1 {
+    font-family: "Playfair Display", serif;
+    text-align: center;
+    color: hsl(249, 84%, 13%);
+    font-size: 36px;
+    text-decoration: underline;
+    font-weight: bolder;
+}
+h2 {
+    text-align: center;
+    color: gray;
+    font-weight: normal;
+}
+p {
+    font-family: "Lato", sans-serif;
+    line-height: 1.8px;
+    color: rgb(40, 40, 40);  /* dark charcoal */
+    font-size: 18px;
+    letter-spacing: 0.3px;
+    text-decoration: line-through;
+}
+p:first-of-type {
+    word-spacing: 2px;
+}
